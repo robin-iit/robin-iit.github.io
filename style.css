@@ -193,16 +193,10 @@ footer {
 
 .research-figure {
     margin: 25px 0;
-<!--  text-align: center; -->
+    text-align: center;
 }
 
-.research-figure.left {
-    text-align: left;
-}
 
-.research-figure.right {
-    text-align: right;
-}
 
 .research-gif {
   width: 100%;
