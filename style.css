@@ -223,17 +223,19 @@ footer {
 }
 
 .photos-300p {
-    width: 100%;
-    max-width: 300px;
-    height: auto;
-    display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
 }
 
 .photos-200p {
-    width: 100%;
-    max-width: 200px;
-    height: auto;
-    display: block;
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
 }
 
 .research-figure figcaption {
