@@ -192,11 +192,24 @@ footer {
 /* defining the image class and gif captions class*/
 
 .research-figure {
+    width: fit-content;
+    max-width: 100%;
     margin: 25px 0;
     text-align: center;
 }
 
+.research-figure.left {
+    margin-right: auto;
+}
 
+.research-figure.center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.research-figure.right {
+    margin-left: auto;
+}
 
 .research-gif {
   width: 100%;
