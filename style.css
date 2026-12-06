@@ -222,6 +222,14 @@ footer {
 }
 
 
+/* using images in a row */
+.photo-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
 /* the cropped image classes mean the class and the container both below */
 
 
