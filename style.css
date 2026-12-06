@@ -205,23 +205,11 @@ footer {
   text-align: center;
 }
 
-.photos-left {
-  width: 100%;
-  max-width: 300px;
-  height: auto;
-  display: block;
-  margin: 20px auto;
-  text-align: left;
-}
-
-
-.photos-right {
-  width: 100%;
-  max-width: 300px;
-  height: auto;
-  display: block;
-  margin: 20px auto;
-  text-align: right;
+.photos-300p {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
 }
 
 .research-figure figcaption {
