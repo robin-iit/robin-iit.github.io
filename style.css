@@ -214,6 +214,13 @@ footer {
     display: block;
 }
 
+.photos-200p {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    display: block;
+}
+
 .research-figure figcaption {
     max-width: 600px;
     margin: 10px auto 0;
