@@ -227,7 +227,8 @@ footer {
   max-width: 300px;
   height: auto;
   display: block;
-  margin: 0 auto;
+  margin: 20px auto;
+  text-align: center;
 }
 
 .photos-200p {
@@ -236,6 +237,7 @@ footer {
   height: auto;
   display: block;
   margin: 0 auto;
+  text-align: center;
 }
 
 .research-figure figcaption {
