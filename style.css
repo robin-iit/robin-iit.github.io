@@ -203,8 +203,9 @@ footer {
 }
 
 .research-figure.center {
-    margin-left: auto;
-    margin-right: auto;
+  margin-left: auto;
+  /* margin-right: auto; */
+  margin-right: 0;
 }
 
 .research-figure.right {
