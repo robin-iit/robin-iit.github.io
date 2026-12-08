@@ -213,7 +213,7 @@ footer {
   margin-right: 0;
 }
 
-.photos-600p {
+.photo-600p {
   width: 100%;
   max-width: 600px;
   height: auto;
@@ -222,7 +222,16 @@ footer {
   text-align: center;
 }
 
-.photos-300p {
+.photo-400p {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.photo-300p {
   width: 100%;
   max-width: 300px;
   height: auto;
@@ -231,7 +240,7 @@ footer {
   text-align: center;
 }
 
-.photos-200p {
+.photo-200p {
   width: 100%;
   max-width: 200px;
   height: auto;
@@ -239,6 +248,17 @@ footer {
   margin: 0 auto;
   text-align: center;
 }
+
+.photo-100p {
+  width: 100%;
+  max-width: 100px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  text-align: center;
+}
+
+
 
 .research-figure figcaption {
     /* max-width: 600px; */
