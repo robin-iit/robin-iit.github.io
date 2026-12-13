@@ -214,6 +214,15 @@ footer {
   margin-right: 0;
 }
 
+.photo-800p {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  text-align: center;
+}
+
 .photo-600p {
   width: 100%;
   max-width: 600px;
